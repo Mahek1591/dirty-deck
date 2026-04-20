@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  
+  --color-midnight: #0D0D15;
+  --color-navy-dark: #1A1A2E;
+  --color-glass: rgba(13, 13, 21, 0.8);
+  --color-rose-soft: #FFB6C1;
+  --color-purple-electric: #BF00FF;
+  --color-crimson-deep: #DC143C;
+  --color-gold-amber: #FFD700;
+  --color-neon-red: #FF3131;
+
+  --shadow-base-glow: 0 0 30px rgba(191, 0, 255, 0.15);
+  --shadow-gold-glow: 0 0 20px rgba(255, 215, 0, 0.2);
+  --shadow-punish-glow: 0 0 40px rgba(255, 49, 49, 0.3);
+}
+
+body {
+  background-color: var(--color-midnight);
+  color: #fff;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+}
+
+.grid-bg {
+  background-image: linear-gradient(rgba(255, 182, 193, 0.03) 1px, transparent 1px), 
+                    linear-gradient(90deg, rgba(255, 182, 193, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.radial-bg {
+  background: radial-gradient(circle at center, #1A1A2E 0%, #0D0D15 100%);
+}
+
+.card-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
